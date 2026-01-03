@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JS ASCII Pro Library Test</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>ASCII Art Generator</h1>
+        <p>Upload an image to see the library in action</p>
+        
+<div class="controls">
+    <div class="input-group">
+        <input type="file" id="upload" accept="image/*">
+    </div>
+    
+    <div class="input-group">
+        <label>Character Set (Darkest to Lightest):</label>
+        <input type="text" id="charSet" value="@#W$9876543210?!abc;:+=-,._ " style="width: 300px;">
+    </div>
+
+    <div class="input-group">
+        <label for="widthRange">Resolution: </label>
+        <input type="range" id="widthRange" min="40" max="300" value="120">
+        <span id="widthValue">120</span>
+        
+        <label>
+        <input type="checkbox" id="useColor" checked> Use Colors
+    </label>
+    <label style="margin-left: 20px;">
+        <input type="checkbox" id="invert"> Invert Brightness
+    </label>
+    </div>
+
+    <button id="generateBtn" class="primary-btn">Generate ASCII Art</button> 
+</div>
+
+        <div class="viewer">
+            <div class="box">
+                <h3>Original Image</h3>
+                <img id="preview" src="" alt="Preview will appear here" style="display:none;">
+            </div>
+            <div class="box">
+                <h3>ASCII Output</h3>
+                <div id="ascii-result"></div>
+            </div>
+        </div>
+    </div>
+    <script type="module" src="script.js"></script>
+</body>
+</html>
